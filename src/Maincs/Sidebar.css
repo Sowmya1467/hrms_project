@@ -1,0 +1,71 @@
+.sidebar {
+  background-color: #f5f5f5;
+  width: 5rem; /* Initial width */
+  transition: width 0.3s ease;  /* Smooth transition */
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  overflow-x: hidden;
+  border-top-right-radius: 20px;  /* Top right corner */
+  border-bottom-right-radius: 20px; /* Bottom right corner */
+  z-index: 1200;
+  position: fixed;
+  height: 100vh;
+}
+
+.sidebar:hover {
+  width: 13.5rem;  
+  overflow-y: hidden;/* Expanded width on hover */
+}
+
+.text-bar {
+  display: none;  /* Initially hide the text */
+}
+
+.sidebar:hover .text-bar {
+  display: block !important;  /* Show text when sidebar is hovered */
+}
+
+.individual-tabs, .nested-list-item {
+  color: black;
+  text-decoration: none;
+  transition: color 0.3s ease, background-color 0.3s ease; /* Smooth transition */
+}
+
+.individual-tabs:hover, .nested-list-item:hover {
+  color: #000;
+  background-color: #534feb;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px; /* Border radius on hover */
+}
+
+/* Sidebar subfield styles */
+.nested-list-item {
+  padding-left: 20px; /* Indent nested items */
+  background-color: transparent; /* Default background for subfields */
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border-radius: 8px;
+}
+
+.nested-list-item:hover {
+  background-color: rgba(83, 79, 235, 0.5); /* 0.5 represents 50% opacity */
+}
+
+
+.nested-list-item.active {
+  background-color: #f5f5f5; /* Active state background color for selected subfield */
+  border-left: 4px solid #534feb; /* Optional: left border for active subfield */
+}
+
+/* Maintain smooth transition */
+.sidebar .individual-tabs,
+.sidebar .nested-list-item {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.subfield{
+  background-color: #ededed;
+  /* border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px; */
+  
+}

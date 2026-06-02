@@ -1,0 +1,47 @@
+.css-1jk99ih-MuiInputBase-input-MuiOutlinedInput-input {
+  padding: 10px 20px 10px 20px !important;
+  height: 12px !important;
+ 
+}
+.css-1v1s326-MuiFormControl-root-MuiTextField-root {
+  margin: 0px !important;
+}
+.css-1v1s326-MuiFormControl-root-MuiTextField-root {
+  padding: 11.5px 8px !important;
+}
+
+.css-1kxd7on-MuiDialogContent-root {
+  overflow: hidden;
+}
+.css-8zsq4c-MuiTypography-root {
+  margin: 28px !important;
+}
+.fade {
+  font-weight: 300;  /* Lighter font weight */
+  color: #888888;    /* Light grey color */
+  opacity: 0.7;      /* Slight transparency */
+}
+.css-ttosvt-MuiGrid-root {
+  margin-left: 30px !important;
+}
+
+/* Hide scrollbar for the entire project but still allow scrolling */
+
+body::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+/* For content where scrolling is required */
+.content {
+  overflow-y: auto ;
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+.content::-webkit-scrollbar {
+  display: none;  /* Chrome, Safari, and Opera */
+}
+.css-1wcaknn {
+  padding: 0px !important;
+}
